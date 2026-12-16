@@ -1,3 +1,4 @@
+/* RESET */
 * {
     margin: 0;
     padding: 0;
@@ -43,12 +44,12 @@ header {
 
 .huracan,
 .urus {
-    min-height: 360px;
+    height: 80vh;
     display: flex;
     justify-content: center;
     align-items: center;
     background-size: cover;
-    background-position: center;
+    background-position: center center;
 }
 
 .huracan {
@@ -162,13 +163,12 @@ footer {
 }
 
 @media screen and (max-width: 992px) {
-
-    .navigation,
-    .menu {
+    .navigation {
         flex-wrap: wrap;
     }
 
     .menu {
+        flex-wrap: wrap;
         justify-content: center;
         padding: 10px;
     }
@@ -183,7 +183,7 @@ footer {
 
     .huracan,
     .urus {
-        min-height: 260px;
+        height: 40vh;
     }
 
     .gallery,
